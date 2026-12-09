@@ -6,11 +6,11 @@ Bản cài đặt MarketPilot cho máy tính. Mã nguồn không nằm ở đây
 
 | Hệ điều hành | Tệp |
 |---|---|
-| macOS (Apple Silicon: M1, M2, M3, M4…) | [MarketPilot-macOS-arm64.dmg](https://github.com/lvphuong/spinxmarketpilot-releases/releases/latest/download/MarketPilot-macOS-arm64.dmg) |
-| macOS (Intel) | [MarketPilot-macOS-x64.dmg](https://github.com/lvphuong/spinxmarketpilot-releases/releases/latest/download/MarketPilot-macOS-x64.dmg) |
+| macOS 12+ (chip Apple: M1, M2, M3, M4…) | [MarketPilot-macOS-arm64.dmg](https://github.com/lvphuong/spinxmarketpilot-releases/releases/latest/download/MarketPilot-macOS-arm64.dmg) |
 | Windows 10/11 (64-bit) | [MarketPilot-Windows-x64-setup.exe](https://github.com/lvphuong/spinxmarketpilot-releases/releases/latest/download/MarketPilot-Windows-x64-setup.exe) |
 
-Không biết máy Mac dùng chip gì: menu Apple → Giới thiệu về máy Mac → dòng "Chip" (Apple M…) hoặc "Bộ xử lý" (Intel).
+Không có bản cho máy Mac chip Intel. Xem máy dùng chip gì: menu Apple → Giới thiệu về máy Mac → dòng "Chip"
+(Apple M…) là dùng được; dòng "Bộ xử lý" (Intel) là không.
 
 ## Cài đặt
 
